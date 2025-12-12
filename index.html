@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <ul class="product-list"></ul>
+
+    <template id="products_tamplate">
+  {{#each this}}
+         <li class="product-item">
+        <h2 class="name">{{name}}</h2>
+        <p class="price">Price: {{price}}</p>
+        <p class="description">{{description}}</p>
+      </li>
+  {{/each}}
+    </template>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.js"></script>
+    <script src="./script.js" type="module"></script>
+  </body>
+</html>
